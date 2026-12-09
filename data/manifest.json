@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "medicalVerified": false,
+  "masterApproved": false,
+  "layers": [
+    {
+      "id": "skin",
+      "label": "Кожа",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "dermis",
+      "label": "Дерма",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "superficial-fat",
+      "label": "Поверхностная жировая клетчатка",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "smas",
+      "label": "SMAS",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "muscles",
+      "label": "Мимические мышцы",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "ligaments",
+      "label": "Связки",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "deep-fat",
+      "label": "Глубокие жировые компартменты",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "arteries",
+      "label": "Артерии",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "veins",
+      "label": "Вены",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "nerves",
+      "label": "Нервы",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "periosteum",
+      "label": "Надкостница",
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "skull",
+      "label": "Костный каркас",
+      "url": null,
+      "status": "pending"
+    }
+  ]
+}
